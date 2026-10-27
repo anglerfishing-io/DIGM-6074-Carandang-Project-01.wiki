@@ -10,5 +10,5 @@ Taking apart an old fan
 Tech that no longer works.
 
 Next steps:
-Polishing the vocoder
+Polishing the vocoder,
 Finding more appliances/tech to use for my interface
